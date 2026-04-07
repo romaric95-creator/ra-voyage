@@ -1,0 +1,14 @@
+<svg width="280" height="60" viewBox="0 0 280 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background for Navy Version -->
+  <!-- <rect width="280" height="60" fill="#0A1F44"/> -->
+  
+  <!-- Stylized Airplane Icon -->
+  <path d="M25 30 L45 25 L50 15 L55 25 L75 30 L55 35 L50 45 L45 35 Z" fill="#D4AF37" />
+  
+  <!-- Globe/Trajectory Arc -->
+  <path d="M20 40 Q50 10 80 40" stroke="#D4AF37" stroke-width="2" fill="none" opacity="0.6"/>
+  
+  <!-- Text -->
+  <text x="85" y="38" font-family="'Inter', sans-serif" font-weight="bold" font-size="22" fill="#D4AF37">RA-VOYAGE</text>
+  <text x="85" y="52" font-family="'Inter', sans-serif" font-size="9" fill="#FFFFFF" opacity="0.8">VOTRE AVENIR COMMENCE PAR UN VOYAGE</text>
+</svg>
